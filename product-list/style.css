@@ -1,0 +1,51 @@
+body{
+height: 100vh;
+}
+.warn{
+    background-color:#f8f7f5;
+
+
+}
+
+
+.cont{
+    border: 1px solid black ;
+    width: 100%;
+    height: 400px;
+    background: url(./images/Neutral\ Beige\ Soft\ &\ Dreamy\ Editorial\ 70\ Stock\ Photos\ for\ Social\ Media\,\ Design\,\ Blog\,\ Faceless\ Digital\ Marketing\ Aesthetic\ _\ AI\ -\ Etsy.jpg);
+}
+.mm{
+    color:rgb(153, 14, 14);
+}
+.bar{
+    border: 3px solid burlywood;
+    color:rgb(153, 14, 14);
+    
+}
+.nn{
+    color:burlywood ;
+}
+.nm{
+    background-color:burlywood;
+}
+.zz{
+    width: 100%;
+    height: 53%;
+    padding: 10px;
+}
+.yy{
+    height: 120%;
+}
+.ooi{
+    height: 4%;
+    text-align: center;
+    font-weight: bolder;
+    font-size: larger;
+   
+}
+.tt{
+     height: 5%;
+    text-align: center;
+    font-weight: bolder;
+    font-size: larger;
+}

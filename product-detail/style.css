@@ -1,0 +1,42 @@
+body{
+    height: 100vh;
+    background: url(./images/Cream\ Background\ with\ Olive\ Tree\ Leaves.jpg);
+    background-size:  cover;
+}
+.pink{
+    height:auto;
+    width: 60%;
+    display: block;
+    margin: 0 auto;
+}
+.cc{
+    background-color: antiquewhite;
+}
+.bo{
+    position: relative;
+    top: 10%;
+}
+.tick{
+    color: rgb(144, 49, 17);
+}
+.star{
+    color: rgb(199, 127, 19);
+}
+.yellow{
+    background-color: rgb(199, 127, 19);
+    width: 28%;
+    height:7%;
+    text-align: center;
+
+}
+.mm{
+    color:rgb(153, 14, 14);}
+    .bar{
+    border: 3px solid burlywood;
+        color:rgb(153, 14, 14);}
+        .zz{
+            background-color: antiquewhite;
+        }
+        .nm{
+    background-color:burlywood;
+}

@@ -1,0 +1,58 @@
+.front{
+    border: solid 2px black;
+    height: 900px;
+    width: 600px;
+    margin-left:auto;
+    margin-right: auto;
+    position: relative;
+    
+}
+img{
+    width: 100%;
+    height:900px;
+}
+.use{
+    position: absolute;
+    top: 45%;
+    left: 20%;
+    border: 1px solid rgb(156, 139, 139);
+    height: 48%;
+    width: 60%;
+       background:rgba(118, 115, 115, 0.5)
+ 
+   
+
+}
+.bu{
+    width:50%;
+    height:50px;
+    position: absolute;
+    left: 25%;
+    top: 70%;
+    
+
+   
+}
+.te{
+  
+    position: absolute;
+    left: 30%;
+    top: 28%;
+
+}
+.leo{
+    width: 80%;
+    position: absolute;
+    left: 10%;
+    top: 10%;
+}
+.log{
+    text-align: center;
+    color: white;
+    margin-top: 5%;
+    font-weight: bolder;
+    font-size: larger;
+}
+body{
+    padding:10px;
+}

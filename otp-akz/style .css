@@ -1,0 +1,89 @@
+body{
+    height:100vh;
+    margin-top: 5%;
+  background: url(./images/download\ \(10\).jpg);
+  background-size:1000%;
+
+}
+.sui{
+    height:auto;
+    width: 800px;
+    border: solid 2px rgb(215, 160, 10);
+    margin-left: auto;
+    margin-right: auto;
+    
+    
+
+
+}
+input{
+    width: 40px;
+    height: 50px;
+    border-radius: 10%;
+    margin: 10px;
+   background: rgb(220, 178, 55);
+   text-align: center;
+  
+    
+
+}
+.leo{
+   
+    width: 30%;
+    display:flex;
+    justify-content:space-around;
+   margin: 10%;
+    position: relative;
+    bottom: 610px;
+    left: 44%;
+    
+
+}
+button{
+    width:19%;
+    height:50%;
+    position: relative;
+    bottom:630px;
+    left: 60%;
+    border-radius: 10px;
+    background-color: rgb(226, 161, 32);
+    font-weight: bolder;
+    font-size: larger;
+
+}
+.oi{
+ position: relative;
+    bottom:620px;
+    left: 51%;
+    border-radius: 30px;
+
+}
+h1{
+    font-weight: bolder;
+    position: relative;
+    bottom: 620px;
+    left: 52%;
+    font-size: 30px;
+   
+    
+}
+.speed{
+position: relative;
+    bottom: 550px; 
+    left: 51%;   
+    font-size:15px;
+    font-weight: bolder;
+
+}
+img{
+    width: 100%;
+    height: 800px;
+}
+.speeds{
+position: relative;
+    bottom: 570px; 
+    left: 51%;   
+    font-size:15px;
+    font-weight: bolder;
+
+}

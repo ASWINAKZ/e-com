@@ -1,0 +1,32 @@
+body{
+   height: 100vh;
+   background-color: antiquewhite;
+}
+.cont{height: 500px;
+width: 60%;
+
+}
+img{
+    width: 40%;
+}
+ .image-1{
+    height: 100%;
+    width: 90%;
+    
+ }
+ .tt{
+    color: black;
+    font-weight: bold;
+    background-color:rgb(198, 136, 10);
+    width: 40%;
+    border-radius: 10px;
+ }
+ .bar{
+    border: 3px solid rgb(22, 22, 21);
+    color:rgb(153, 14, 14);}
+    .nn{
+    color:rgb(20, 15, 8) ;
+}
+.white{
+   background-color:burlywood;
+}

@@ -1,0 +1,49 @@
+body{
+    height:100vh;
+    padding: 80px;
+  
+}
+.sign{
+    height:800px;
+    width: 500px;
+    border: solid 2px black;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+img{
+    width: 500px;
+    height: 800px;
+}
+.aa{
+    width: 300px;
+    position: relative;
+    left: 10%;
+    padding: 10px;
+}
+.bb{
+    
+    height: 72%;
+    width: 72%;
+    position: relative;
+    bottom: 75%;
+    left: 15%;
+    background: rgba(161, 150, 125, 0.5);
+   
+}
+.oo{
+    position: relative;
+    left: 30%;
+    width: 150px;
+    height:50px;
+    font-weight: bolder;
+}
+.dd{
+    position: relative;
+    left: 15%;
+}
+.uu{
+    font-weight: bolder;
+    font-size: larger;
+    color: rgb(224, 223, 213);
+}
